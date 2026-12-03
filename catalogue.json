@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "cffe2e94-35f8-49a2-bd51-9010e1d9d939",
+      "content": {
+        "slug": "apropos",
+        "title": "Salut, moi c’est Jeremylevrais.",
+        "summary": "Bienvenue dans mon univers : un endroit pour partager mes idées, mes projets numériques et les outils que j’ai envie de voir exister.",
+        "body": "## Créer des outils qui me ressemblent.\n\nAvec JERELOGICIEL, je donne vie à des projets autour de la navigation, de la communication, de la création et de la télévision. J’aime imaginer des expériences personnalisables et accessibles, qui s’adaptent aux usages de chacun.\n\n## La technologie à ma façon.\n\nJe suis une personne en situation de handicap et j’utilise notamment le contrôle par le regard pour interagir avec mes appareils. Cette expérience nourrit mon envie de créer des outils accessibles, personnalisables et agréables à utiliser.\n\nJe partage aussi mon univers en live : mes projets, mes découvertes et les moments que je passe avec ma communauté.\n\n## Retrouve-moi en ligne.\n\n## Écris-moi.\n\nUne question ou une idée à partager ? Tu peux me contacter par e-mail.",
+        "category": "",
+        "kind": "page",
+        "images": [],
+        "download": "",
+        "links": [
+          {
+            "url": "https://www.twitch.tv/jeremylevrais",
+            "label": "Twitch jeremylevrais"
+          },
+          {
+            "url": "https://www.youtube.com/@Jeremylevrais",
+            "label": "YouTube @Jeremylevrais"
+          },
+          {
+            "url": "https://www.tiktok.com/@jeremyoff3",
+            "label": "TikTok @jeremyoff3"
+          },
+          {
+            "url": "https://www.instagram.com/Jeremlevrais/",
+            "label": "Instagram @Jeremlevrais"
+          },
+          {
+            "url": "https://github.com/jeremylevrai",
+            "label": "GitHub jeremylevrai"
+          },
+          {
+            "url": "mailto:jeremy@jeremylevrai.pro",
+            "label": "jeremy@jeremylevrai.pro"
+          }
+        ],
+        "version": "",
+        "menu": true,
+        "legacy": "apropos.html"
+      }
+    },
+    {
+      "id": "3d5a6c49-a11b-4537-b1ef-6002635f23e9",
+      "content": {
+        "slug": "assistvocal",
+        "title": "AssistVocal",
+        "summary": "Une application de communication pour écrire des phrases et les faire prononcer, avec une interface qui peut s’adapter à ta façon de l’utiliser.",
+        "body": "## Découvre ce que tu peux faire.\n\n## Communiquer\n\nSaisie de texte, lecture vocale, phrases enregistrées, catégories, favoris et brouillons.\n\n## Accessibilité\n\nDifférentes tailles d’interface et option de grandes cibles ; commandes adaptées au regard selon la configuration.\n\n## Voix et audio\n\nChoix de voix et réglages audio ; certaines voix nécessitent un moteur ou un service complémentaire.\n\n## Texte pour les lives\n\nPersonnalisation de l’apparence et aperçu pour les sources OBS ou TikTok Studio.\n\n## Un aperçu de AssistVocal\n\n## Avant de commencer\n\nPour utiliser : PC Windows ; l’accès depuis un iPad nécessite la configuration de la connexion locale.\n\nÀ savoir : Les fonctions audio et les sources live dépendent de la configuration ; leur fonctionnement doit être vérifié avec chaque appareil et logiciel.\n\nLes fichiers de téléchargement ne sont pas encore publiés.",
+        "category": "",
+        "kind": "software",
+        "images": [
+          "/captures/assistvocal-personnalisation.png"
+        ],
+        "download": "",
+        "links": [],
+        "version": "",
+        "menu": false,
+        "legacy": "assistvocal.html"
+      }
+    },
+    {
+      "id": "7c2c3c84-babf-4381-bb4f-8337ad15b6f0",
+      "content": {
+        "slug": "hub",
+        "title": "Jeremylevrais Hub",
+        "summary": "Un centre de contrôle pour retrouver tes applications, tes outils Windows et tes commandes dans un espace personnalisable.",
+        "body": "## Découvre ce que tu peux faire.\n\n## Applications\n\nCatalogue, favoris, recherche, groupes et ouverture d’applications ou de liens.\n\n## Contrôle du PC\n\nAccès aux outils Windows et gestion des fenêtres disponibles sur le PC.\n\n## Deck et accessibilité\n\nEspaces Deck et PlayAbility, thèmes et grandes cibles facultatives.\n\n## Studio et assistant\n\nCommandes OBS et espace Yoda selon les services et connexions configurés.\n\n## Un aperçu de Jeremylevrais Hub\n\n## Avant de commencer\n\nPour utiliser : PC Windows ; accès iPad sur le réseau local après appairage.\n\nÀ savoir : Les intégrations OBS, Twitch et IA nécessitent une configuration spécifique ; certaines fonctions dépendent de services externes.\n\nLes fichiers de téléchargement ne sont pas encore publiés.",
+        "category": "",
+        "kind": "software",
+        "images": [
+          "/captures/hub-personnalisation.png"
+        ],
+        "download": "",
+        "links": [],
+        "version": "",
+        "menu": false,
+        "legacy": "hub.html"
+      }
+    },
+    {
+      "id": "e66c0e25-0263-4836-bcc2-f0aa36ebf9ac",
+      "content": {
+        "slug": "j-web",
+        "title": "J Web",
+        "summary": "Un navigateur qui prend la forme de tes habitudes : organise tes sites, personnalise ton espace et retrouve tes outils au même endroit.",
+        "body": "## Découvre ce que tu peux faire.\n\n## Navigation\n\nOnglets, suggestions locales, recherche et choix du moteur ; démarrage sur l’accueil, les onglets précédents ou des pages choisies.\n\n## Favoris\n\nBarre de favoris, dossiers, réorganisation, recherche et import ou export.\n\n## À ta façon\n\nAmbiances, couleurs, tailles, effets et sons réglables ; page d’accueil personnalisable.\n\n## Outils\n\nGestionnaire de téléchargements, fenêtre privée, assistant IA et prise en charge partielle des extensions Chrome.\n\n## Un aperçu de J Web\n\n## Avant de commencer\n\nPour utiliser : Windows ; certaines fonctions demandent des services ou logiciels complémentaires.\n\nÀ savoir : Android et les extensions sont expérimentaux. Le remplissage JerePass, le Play Store et les mises à jour automatiques demandent encore des vérifications ; aucun VPN n’est annoncé comme disponible.\n\nVersion Windows en cours d’essai. Installateur non signé : Windows peut afficher un avertissement.",
+        "category": "",
+        "kind": "software",
+        "images": [
+          "/captures/jweb-accueil.png",
+          "/captures/jweb-favoris.png"
+        ],
+        "download": "https://github.com/jeremylevrai/jerelogiciel/releases/download/beta-2026-11/J-Web-Setup-0.6.2.exe",
+        "links": [],
+        "version": "",
+        "menu": false,
+        "legacy": "j-web.html"
+      }
+    },
+    {
+      "id": "4da1f931-5446-4e9f-bf17-979dbfbb3fb5",
+      "content": {
+        "slug": "jeredock",
+        "title": "JereDock",
+        "summary": "Garde tes applications et tes commandes à portée de main dans un dock pensé pour être personnalisé et accessible.",
+        "body": "## Découvre ce que tu peux faire.\n\n## Accès rapide\n\nRaccourcis d’applications, fenêtres ouvertes, piles de dossiers et bibliothèque des applications.\n\n## Personnalisation\n\nThèmes, grosses icônes, effet loupe et organisation par glisser-déposer.\n\n## Widgets\n\nHorloge, volume, musique et indicateurs système selon les fonctions disponibles.\n\n## Accessibilité\n\nMode de modification à gros boutons et option de clic par regard.\n\n## Captures à venir\n\nDes captures de l’application seront ajoutées prochainement.\n\n## Avant de commencer\n\nPour utiliser : PC Windows.\n\nÀ savoir : Certaines fonctions matérielles et d’intégration Windows restent à vérifier en utilisation réelle.\n\nVersion Windows en cours d’essai. Installateur non signé : Windows peut afficher un avertissement.",
+        "category": "",
+        "kind": "software",
+        "images": [],
+        "download": "https://github.com/jeremylevrai/jerelogiciel/releases/download/beta-2026-11/JereDock-Setup-1.0.0.exe",
+        "links": [],
+        "version": "",
+        "menu": false,
+        "legacy": "jeredock.html"
+      }
+    },
+    {
+      "id": "d171c2a1-6df6-40e5-b683-b659908d2758",
+      "content": {
+        "slug": "jerestudio",
+        "title": "JereStudio",
+        "summary": "Compose, enregistre et arrange tes idées dans un studio musical conçu pour être utilisé à la souris ou avec des commandes accessibles.",
+        "body": "## Découvre ce que tu peux faire.\n\n## Composer\n\nPistes instrumentales, batterie et audio ; piano roll, accords, arpégiateur et grille de batterie.\n\n## Bibliothèque\n\nInstruments synthétisés, kits de batterie, boucles et modèles de départ.\n\n## Enregistrer et mixer\n\nEntrées audio, mixeur, niveaux, effets et traitements de voix selon la configuration.\n\n## Exporter\n\nExport WAV ou MP3, sélection ou pistes séparées ; sauvegarde des projets.\n\n## Captures à venir\n\nDes captures de l’application seront ajoutées prochainement.\n\n## Avant de commencer\n\nPour utiliser : PC Windows ; microphone ou entrée audio nécessaires à l’enregistrement.\n\nÀ savoir : L’enregistrement sur matériel réel et certains formats d’import ou d’export restent à vérifier.\n\nVersion Windows en cours d’essai. Installateur non signé : Windows peut afficher un avertissement.",
+        "category": "",
+        "kind": "software",
+        "images": [],
+        "download": "https://github.com/jeremylevrai/jerelogiciel/releases/download/beta-2026-11/JereStudio-Setup-1.0.0.exe",
+        "links": [],
+        "version": "",
+        "menu": false,
+        "legacy": "jerestudio.html"
+      }
+    },
+    {
+      "id": "16ad21e1-47e9-4bc4-bf34-c3de8716de5d",
+      "content": {
+        "slug": "tv-os",
+        "title": "Jeremylevrais TV OS",
+        "summary": "Un univers conçu pour le grand écran, avec une interface et des raccourcis adaptés à la navigation sur télévision.",
+        "body": "## Découvre ce que tu peux faire.\n\n## Accueil TV\n\nRetrouve applications et raccourcis dans une interface destinée au grand écran.\n\n## À personnaliser\n\nFavoris et réglages pour organiser l’espace selon tes usages.\n\n## Navigation\n\nCommandes adaptées à la télévision et à ses modes de navigation.\n\n## Site dédié\n\nRetrouve la présentation complète et les informations disponibles sur le site TV OS.\n\n## Un aperçu de Jeremylevrais TV OS\n\n## Avant de commencer\n\nPour utiliser : L’utilisation dépend de l’appareil et des fonctions choisies.\n\nÀ savoir : La disponibilité des services et applications varie selon les appareils et leur configuration.",
+        "category": "",
+        "kind": "software",
+        "images": [
+          "/captures/tv-os-accueil.jpg"
+        ],
+        "download": "",
+        "links": [
+          {
+            "url": "https://tv.jeremylevrai.pro/",
+            "label": "Visiter le site TV OS"
+          }
+        ],
+        "version": "",
+        "menu": false,
+        "legacy": "tv-os.html"
+      }
+    },
+    {
+      "id": "jlink-preparation",
+      "content": {
+        "slug": "jlink",
+        "title": "JereLink",
+        "kind": "software",
+        "category": "Windows et iPhone",
+        "summary": "Un projet Windows pour afficher l’écran d’un iPhone et le piloter en USB.",
+        "version": "",
+        "body": "## L’iPhone depuis Windows\n\nJereLink réunit un aperçu de l’écran, des commandes pour l’iPhone et des raccourcis personnalisables dans une interface Windows.\n\n## Connexion et diagnostic\n\nLa connexion utilise un câble USB. L’appairage et les services développeur de l’iPhone doivent être configurés pour les fonctions de contrôle. Un espace Diagnostic accompagne cette configuration.\n\n## Disponibilité\n\nLe projet est en développement. La version publique à télécharger sera ajoutée lorsqu’elle sera prête.",
+        "images": [],
+        "links": [],
+        "download": "",
+        "menu": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+document.getElementById('mail-form').addEventListener('submit',event=>{event.preventDefault();const form=event.currentTarget;location.href='mailto:jeremy@jeremylevrai.pro?subject='+encodeURIComponent(form.elements.subject.value)+'&body='+encodeURIComponent('De '+form.elements.name.value+'\n\n'+form.elements.body.value);});
