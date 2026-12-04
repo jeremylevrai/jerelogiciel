@@ -67,8 +67,9 @@ export function createCMS({transport=fetch,storage=localStorage}={}){
     const clean=validate(row.draft);
     if(latest.some(p=>p.id!==id&&p.content.slug===clean.slug))throw fail(409,'Cette adresse est déjà publiée.');
     const next=latest.filter(p=>p.id!==id);if(!hide)next.push({id,content:clean});const items=next.map(p=>p.content);
+    for(const entry of latest){const existing=await file(entry.content.slug+'.html',head.object.sha);if(/name=["']jerelogiciel-visual-editor["']/.test(existing))throw fail(409,'Une page a été modifiée dans l’éditeur visuel. Pour préserver ses changements, utilise l’éditeur visuel.');}
     const tree=[{path:'catalogue.json',mode:'100644',type:'blob',content:JSON.stringify({version:1,pages:next},null,2)+'\n'}];
-    const home=await file('index.html',head.object.sha);tree.push({path:'index.html',mode:'100644',type:'blob',content:renderHome(home,items)});
+    const home=await file('index.html',head.object.sha);if(/name=["']jerelogiciel-visual-editor["']/.test(home))throw fail(409,'L’accueil a été modifié dans l’éditeur visuel. Pour éviter de perdre ces changements, la publication depuis l’ancien éditeur est désactivée.');tree.push({path:'index.html',mode:'100644',type:'blob',content:renderHome(home,items)});
     for(const page of items){
       let html;
       if(page.legacy){html=await file(page.legacy,head.object.sha);html=html.replace(/<link rel="stylesheet" href="control.css">/g,'');html=decorate(html,items);}else html=renderPage(page,items);
