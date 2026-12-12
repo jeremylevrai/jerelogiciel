@@ -166,14 +166,24 @@
         "title": "JereLink",
         "kind": "software",
         "category": "Windows et iPhone",
-        "summary": "Un projet Windows pour afficher l’écran d’un iPhone et le piloter en USB.",
-        "version": "",
-        "body": "## L’iPhone depuis Windows\n\nJereLink réunit un aperçu de l’écran, des commandes pour l’iPhone et des raccourcis personnalisables dans une interface Windows.\n\n## Connexion et diagnostic\n\nLa connexion utilise un câble USB. L’appairage et les services développeur de l’iPhone doivent être configurés pour les fonctions de contrôle. Un espace Diagnostic accompagne cette configuration.\n\n## Disponibilité\n\nLe projet est en développement. La version publique à télécharger sera ajoutée lorsqu’elle sera prête.",
+        "summary": "Affiche l’écran de ton iPhone sur Windows et retrouve ses commandes en USB, avec une interface inspirée d’iOS et un mode sombre.",
+        "version": "1.5 — version d’essai",
+        "body": "## L’iPhone depuis Windows\n\nJereLink réunit l’aperçu de l’écran, les commandes de l’iPhone et les raccourcis personnalisables dans une interface Windows.\n\n## Nouveautés de la version 1.5\n\n- Interface inspirée d’iOS et grandes commandes regroupées.\n- Mode clair ou sombre, avec choix conservé au redémarrage.\n- Nouveau suivi du glissement, geste du bord inférieur et molette progressive dans le lecteur avec décodage JereLink.\n- Boutons pour transférer du texte avec accents et emojis au presse-papiers de l’iPhone.\n\n## Télécharger et lancer\n\nTélécharge le ZIP Windows x64, extrais-le entièrement puis ouvre Lancer-JereLink.cmd. Pour créer les raccourcis du Bureau et du menu Démarrer, utilise Installer-JereLink.cmd.\n\n## Avant de commencer\n\nIl faut un PC Windows x64, un câble USB et les pilotes Apple. L’iPhone doit être déverrouillé et appairé ; le contrôle demande les services développeur iOS. L’espace Diagnostic aide à configurer la connexion.\n\nVersion en cours d’essai : la fluidité du nouveau glissement à la souris et l’insertion du collage dans les applications iOS restent à confirmer. Le lecteur HEVC natif et le mode par captures conservent leurs commandes précédentes. La compatibilité iPad reste à vérifier.",
         "images": [],
-        "links": [],
-        "download": "",
+        "links": [
+          {
+            "url": "https://github.com/jeremylevrai/JereLink/releases/tag/v1.5.0",
+            "label": "Nouveautés et notes de version"
+          },
+          {
+            "url": "https://github.com/jeremylevrai/JereLink",
+            "label": "JereLink sur GitHub"
+          }
+        ],
+        "download": "https://github.com/jeremylevrai/JereLink/releases/download/v1.5.0/JereLink-1.5-iOS-Windows-x64.zip",
         "menu": false
       }
     }
   ]
 }
+
